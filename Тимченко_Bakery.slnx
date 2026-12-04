@@ -1,0 +1,5 @@
+<Solution>
+  <Project Path="HashPasswordLib/HashPasswordLib.csproj" Id="3b3c3eea-9d26-4bce-9f6f-978edcbdd39e" />
+  <Project Path="Тимченко_Bakery/Тимченко_Bakery.csproj" Id="6b2cb0fe-d813-434b-85ef-07f10a9f1981" />
+  <Project Path="Тимченко_Bakery_Console/Тимченко_Bakery_Console.csproj" Id="f4362769-f565-4273-8592-d18f6b5a1432" />
+</Solution>
